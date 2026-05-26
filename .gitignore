@@ -1,0 +1,7 @@
+# Raw inputs and scripts
+*_deck*.txt
+*seed_deck*.txt
+run_telemetry.py
+
+# Internal monetization details
+monetization_setup.md
